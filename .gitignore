@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+data/
+*.silk
+*.wav
+*.mp3
+*.pcm
+*.log
+.claude/
